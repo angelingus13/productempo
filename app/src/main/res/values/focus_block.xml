@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="focus_block_default_minutes" translatable="false">60</string>
+<string name="focus_block_finished">Esta sesión ha terminado. El Pomodoro de trabajo y los horarios que sigan activos conservan su protección.</string>
+<plurals name="focus_block_remaining">
+<item quantity="one">Perfil: %1$s\nQueda aproximadamente %2$d minuto.\n\nEsta sesión mantiene sus apps y dominios aunque cambies o elimines el perfil original. Continúa durante los descansos del Pomodoro.</item>
+<item quantity="other">Perfil: %1$s\nQuedan aproximadamente %2$d minutos.\n\nEsta sesión mantiene sus apps y dominios aunque cambies o elimines el perfil original. Continúa durante los descansos del Pomodoro.</item>
+</plurals>
+</resources>

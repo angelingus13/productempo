@@ -1,0 +1,26 @@
+name: Proponer una mejora
+description: Explica qué te gustaría poder hacer con Productempo.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Busca primero propuestas similares. Usa ejemplos ficticios y evita capturas con información personal.
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: ¿Qué intentas hacer y qué dificultad encuentras?
+      description: Describe una situación concreta de estudio u organización.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Qué cambio te ayudaría?
+      description: Indica cómo sabrías que la mejora resuelve el problema.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: ¿Cómo lo resuelves ahora?
+      description: Si has probado alguna alternativa, cuéntanos qué te falta.

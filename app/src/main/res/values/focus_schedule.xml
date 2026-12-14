@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="focus_schedule_profile">Perfil: %1$s. Se guarda una copia de sus apps y dominios.</string>
+<string name="focus_schedule_start">Desde %1$s</string>
+<string name="focus_schedule_end">Hasta %1$s</string>
+<string name="focus_schedule_rules">Los días indican cuándo empieza el periodo. Si el fin es anterior al inicio, termina al día siguiente. Si ambas horas coinciden, dura un día completo. Usa la zona indicada aunque viajes. En cambios de hora, sigue la hora local: una hora repetida se protege dos veces; una hora inexistente se omite. Al guardar se activa inmediatamente si corresponde al horario actual. Puedes pausarlo desde la lista.</string>
+</resources>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'"
+    />
+    <meta name="theme-color" content="#f5f2ec" />
+    <title>Productempo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="study.css" />
+  </head>
+  <body>
+    <a href="#app" class="skip-link">Saltar al contenido</a>
+    <header class="app-header">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M9 5h13c9 0 13 5 13 12s-5 12-13 12h-5v7H9V5Zm8 7v10h5c4 0 6-2 6-5s-2-5-6-5h-5Z"
+          />
+          <path fill="var(--accent)" d="m26 30 4 3 6-8 3 2-8 11-7-5Z" /></svg
+        ><span
+          >productempo<span class="brand-caption"
+            >Agenda · enfoque · hábitos</span
+          ></span
+        >
+      </div>
+      <div class="header-actions"><button id="quick-button" class="icon-button" aria-label="Acciones rápidas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button id="settings-button" class="icon-button" aria-label="Ajustes">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 17h16M8 4v6m8 4v6" />
+        </svg>
+      </button></div>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <nav id="nav" aria-label="Navegación principal"></nav>
+    <dialog id="dialog" aria-labelledby="form-title">
+      <form id="form">
+        <div class="dialog-top">
+          <span class="handle"></span
+          ><button
+            type="button"
+            id="cancel"
+            class="icon-button"
+            aria-label="Cerrar formulario"
+          >
+            ×
+          </button>
+        </div>
+        <div id="fields"></div>
+        <p class="error" id="error" role="alert" tabindex="-1"></p>
+        <footer>
+          <button class="primary" id="submit-form" type="submit">
+            Guardar
+          </button>
+        </footer>
+      </form>
+    </dialog>
+    <dialog id="sheet" aria-labelledby="sheet-title">
+      <div class="dialog-top">
+        <span class="handle"></span
+        ><button
+          type="button"
+          id="close-sheet"
+          class="icon-button"
+          aria-label="Cerrar detalle"
+        >
+          ×
+        </button>
+      </div>
+      <div id="sheet-body"></div>
+    </dialog>
+    <dialog id="discard-dialog" aria-labelledby="discard-title"><h2 id="discard-title">Tienes cambios sin guardar</h2><p class="detail-notes">Puedes seguir editando o descartar estos cambios.</p><div class="stack"><button id="keep-editing" class="primary">Seguir editando</button><button id="discard-editing" class="danger">Descartar cambios</button></div></dialog>
+    <div id="toast" role="status"></div>
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+    <script src="habit-metrics.js"></script>
+    <script src="habit-charts.js"></script>
+    <script src="workspace.js"></script>
+    <script src="plus.js"></script>
+    <script src="planning.js"></script>
+    <script src="study-queue.js"></script>
+    <script src="study.js"></script>
+    <script src="views.js"></script>
+  </body>
+</html>

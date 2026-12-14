@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="focus_status_summary">%1$s\n\nLa protección del Pomodoro se libera al pausar o descansar. Los bloqueos independientes y los horarios activos continúan durante los descansos. Vuelve al inicio del teléfono cuando detecta una selección bloqueada.\n\nWebs: compatible con Chrome cuando expone su barra de dirección. No filtra la red ni garantiza bloquear otros navegadores, incógnito o direcciones ocultas. Pendiente de validación en teléfono.</string>
+</resources>

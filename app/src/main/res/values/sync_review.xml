@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="sync_choice_local" type="id" />
+    <item name="sync_choice_remote" type="id" />
+    <item name="sync_choice_base" type="id" />
+    <string name="sync_review_hint">%1$s\n\nElige qué conservar. No se guardará nada hasta confirmar toda la revisión.</string>
+    <string name="sync_review_option">%1$s\n%2$s</string>
+</resources>

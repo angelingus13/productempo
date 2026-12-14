@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.memora.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "com.memora.app"
+        minSdk 24
+        targetSdk 36
+        versionCode 46
+        versionName "5.34.0"
+        buildConfigField 'boolean', 'DRIVE_OAUTH_ENABLED', ((project.findProperty('driveOAuthEnabled') ?: 'false').toString() == 'true').toString()
+        buildConfigField 'String', 'PLAY_BILLING_KEY', '"' + (project.findProperty('playBillingKey') ?: '') + '"'
+    }
+
+    testOptions { unitTests.includeAndroidResources = true }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "com.google.android.gms:play-services-auth:22.0.0"
+    implementation platform("org.jetbrains.kotlin:kotlin-bom:1.8.22")
+    implementation "com.android.billingclient:billing:9.1.0"
+    testImplementation "junit:junit:4.13.2"
+    testImplementation "org.robolectric:robolectric:4.14.1"
+}

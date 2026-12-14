@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict');
+const {monthly}=require('../app/src/main/assets/habit-metrics.js');
+const h={id:'a',start:'2026-09-01',days:'0,1,2,3,4,5,6',target:1};
+const negative={...h,id:'b',negative:true,target:0};
+let data=monthly([h,negative],[{habit:'a',date:'2026-09-01',value:1},{habit:'a',date:'2026-09-02',value:0},{habit:'b',date:'2026-09-01',value:0}], '2026-09','2026-09-02');
+assert.deepEqual(data.total,{planned:4,hit:2,miss:1,missing:1});
+assert.equal(data.days.length,30);
+assert.equal(data.days[2].future,true);
+assert.equal(data.days[2].planned,0);
+assert.equal(monthly([{...h,days:'1'}],[],'2026-09','2026-09-07').total.planned,1);
+assert.equal(monthly([{...h,start:'2026-09-05'}],[],'2026-09','2026-09-03').total.planned,0);
+assert.equal(monthly([],[],'2024-02','2024-02-29').days.length,29);
+assert.equal(monthly([],[],'2025-02','2025-02-28').days.length,28);
+assert.equal(monthly([h],[{habit:'a',date:'2026-09-21',value:1}],'2026-09','2026-09-20').total.hit,0);
+assert.equal(monthly([negative],[],'2026-09','2026-09-01').total.hit,0);
+assert.equal(monthly([h],[{habit:'a',date:'2026-09-01',value:1},{habit:'a',date:'2026-09-01',value:0}],'2026-09','2026-09-01').total.miss,1);
+console.log('11 habit chart assertions passed.');

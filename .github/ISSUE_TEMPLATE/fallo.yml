@@ -1,0 +1,32 @@
+name: Informar de un fallo
+description: Describe un comportamiento inesperado que podamos reproducir.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Usa ejemplos inventados. No adjuntes copias, recibos, credenciales ni datos personales. Si el fallo afecta a la seguridad, sigue SECURITY.md antes de publicar detalles.
+  - type: input
+    id: entorno
+    attributes:
+      label: Versión de Productempo y de Android
+      placeholder: Productempo 5.34.0 en Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué pasos permiten reproducirlo?
+      description: Indica desde qué pantalla empiezas y si depende de un permiso concreto.
+      placeholder: |
+        1. Crear un tema de prueba.
+        2. Programar un repaso para hoy.
+        3. Volver a la pantalla de inicio.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: ¿Qué ocurrió y qué esperabas que ocurriera?
+      description: Añade la frecuencia del fallo y el mensaje de error si lo hubo, sin datos personales.
+    validations:
+      required: true
