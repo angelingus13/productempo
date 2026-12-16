@@ -26,7 +26,11 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Preparar Android SDK
-        run: sdkmanager "platforms;android-36" "build-tools;35.0.0"
+        shell: bash
+        run: |
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/35.0.0/aapt2" ]]; then
+            "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-36" "build-tools;35.0.0"
+          fi
       - name: Pruebas, lint y APK de depuración
         run: ./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug
       - name: Conservar resultados de las pruebas
